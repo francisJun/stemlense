@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "523394259612",
+    "project_id": "stemlense",
+    "storage_bucket": "stemlense.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523394259612:android:18d153b6eb1e566abd6b59",
+        "android_client_info": {
+          "package_name": "com.stemlens.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn_oYF8MLS8GupvaHFIEhMI05OUI-4siQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
