@@ -27,8 +27,7 @@
 
 ## Video Demo
 
-> [!TIP]
-> Add your 3-minute screencast link here before submission (e.g., Google Drive or YouTube) demonstrating STEMLens on Android & iOS.
+> [Link to Demo](https://drive.google.com/file/d/1wrZWfLFz7G-PUr5UzqYBWvEgAnT7XiYV/view?usp=sharing)
 
 ---
 
