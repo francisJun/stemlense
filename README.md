@@ -25,14 +25,14 @@
 
 ---
 
-## 🎥 Video Demo
+## Video Demo
 
 > [!TIP]
 > Add your 3-minute screencast link here before submission (e.g., Google Drive or YouTube) demonstrating STEMLens on Android & iOS.
 
 ---
 
-## 🧪 Judge's Walkthrough
+## Judge's Walkthrough
 
 Follow this quick flow to experience the core features of **STEMLens**:
 
@@ -55,30 +55,34 @@ Follow this quick flow to experience the core features of **STEMLens**:
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### 1. Interactive STEM Scanner & Foreground Cutout
+
 - Guided camera viewfinder (**CameraX** on Android, **AVFoundation** on iOS) with upright orientation handling and frame-aligned cropping.
 - On-device foreground segmentation (**Google ML Kit** on Android, **Apple Vision** on iOS 17+) isolates the scanned subject over its scene with touch-drag parallax and audio-synced speaking motion.
 
 ### 2. Unique Character Personalities & Regional Accents
+
 - Every subject becomes a distinct first-person educational character with its own personality, voice identity, and regional accent (including **Ghanaian English** `en-GH`).
 - Powered by **Firebase AI Logic** (`gemini-3.5-flash-lite` for vision/chat/quizzes and `gemini-3.8-flash-lite-tts` for expressive AI voices), with local WAV audio caching and character-matched on-device TTS fallback.
 
 ### 3. Accuracy-First Learning (Talk, Learn & Quiz)
+
 - Separates honest vision identification (with confidence & uncertainty notes), verified scientific facts, simplified analogies, and real structural components.
 - Learners can switch between **Character mode** and **AI Tutor mode** and tailor explanation depth (**Simple**, **Standard**, **Advanced**).
 
 ### 4. Ready Out of the Box & Offline-Friendly
+
 - Ships with **6 pre-scanned specimens** and built-in offline conceptual quizzes so learners can start immediately.
 - All sessions, chat transcripts, quiz attempts, and generated voice clips are stored locally on device via **Room 3** and local cache.
 
 ---
 
-## 🛠️ Tech Stack & KMP Architecture
+## Tech Stack & KMP Architecture
 
 | Layer | Technology |
-|-------|------------|
+| ------- | ------------ |
 | **Language** | Kotlin 2.4 (Kotlin Multiplatform) |
 | **Platforms** | Android & iOS |
 | **UI** | Compose Multiplatform (Material 3) |
@@ -118,43 +122,46 @@ MobileApp/
 
 ---
 
-## 🚀 How to Run
-
-> [!NOTE]
-> **Ready to run out of the box:** All required service configurations are preconfigured in this repository—no API key setup or external account creation is needed.
+## How to Run
 
 ### Prerequisites
+
 - **Android Studio** (Ladybug or newer) with KMP support
 - **Xcode 16+** on macOS (for iOS)
 - **JDK 17+** (Gradle automatically provisions toolchains via foojay)
 
 ### 1. Clone the Repository
+
 ```bash
 git clone <your-repo-url>
 cd MobileApp
 ```
 
-### 🤖 Android
+### Android
+
 Open the `MobileApp/` directory in **Android Studio**, select the `androidApp` run configuration, and click **Run** on an Android device or emulator.
 
 *Or build and install from the command line (inside `MobileApp/`):*
+
 ```bash
 ./gradlew :androidApp:installDebug
 ```
 
 To build the debug APK without installing:
+
 ```bash
 ./gradlew :androidApp:assembleDebug
 ```
 
-### 🍎 iOS
+### iOS
+
 1. Open `MobileApp/iosApp/iosApp.xcodeproj` in **Xcode**.
 2. Select your Signing Team under **Signing & Capabilities** (if running on a physical device).
-3. Choose an iPhone Simulator or physical iOS 17+ device and click **Run (▶️)**.
+3. Choose an iPhone Simulator or physical iOS 17+ device and click **Run**.
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 - **Gradle sync issues**: Run `./gradlew spotlessCheck` or `./gradlew :androidApp:assembleDebug` from `MobileApp/` to verify the toolchain and dependencies.
 - **Camera or microphone prompts**: Grant camera and microphone permissions when prompted to test live scanning and voice questions. All 6 **Explore** specimens, study notes, and built-in quizzes also work without camera access.
